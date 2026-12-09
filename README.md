@@ -1,3 +1,5 @@
+> **Moved.** This guard is now `keystone` in [appsec-gates](https://github.com/Unskilled0ne/appsec-gates), alongside the other application-security guards and an AST scanner. This repository is archived.
+
 # keystone
 
 **JWTs signed with a high-entropy secret — a guessable HS256 secret proven forgeable both ways in CI.**
